@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Device Control POC</string>
+    <string name="device_admin_label">Device Control DPC</string>
+    <string name="device_admin_description">Proof of Concept Device Policy Controller for device-wide camera restrictions.</string>
+</resources>

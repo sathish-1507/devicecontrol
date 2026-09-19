@@ -1,0 +1,6 @@
+{
+  "name": "Device Control POC",
+  "description": "Android Enterprise Device-Wide Camera Control Proof of Concept (DPC) using DevicePolicyManager",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
